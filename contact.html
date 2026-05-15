@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Resin With Love</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">Resin With Love</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="custom-orders.html">Custom</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" style="min-height: 60vh; padding: 8rem 0 4rem;">
+    <div class="container">
+      <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+        <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 1.5rem;">Get In Touch</h1>
+        <p style="font-size: 1.3rem; color: var(--text-light);">We're here to help bring your resin dreams to life!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Content -->
+  <section class="section">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;">
+        
+        <!-- Contact Form -->
+        <div>
+          <h2 style="margin-bottom: 2rem; color: var(--text-dark);">Send us a Message</h2>
+          <form id="contactForm" class="review-form fade-in">
+            <div class="form-row">
+              <div class="form-group">
+                <label><i class="fas fa-user"></i> Name</label>
+                <input type="text" id="contactName" required>
+              </div>
+              <div class="form-group">
+                <label><i class="fas fa-envelope"></i> Email</label>
+                <input type="email" id="contactEmail" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label><i class="fas fa-phone"></i> Phone</label>
+              <input type="tel" id="contactPhone">
+            </div>
+            <div class="form-group">
+              <label><i class="fas fa-message"></i> Message</label>
+              <textarea rows="5" id="contactMessage" required placeholder="Tell us how we can help you..."></textarea>
+            </div>
+            <button type="submit" class="cta-button" style="width: 100%;">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="review-form fade-in" style="background: linear-gradient(135deg, var(--primary-pink), var(--lavender)); color: var(--white);">
+          <h2 style="margin-bottom: 2rem;">Contact Information</h2>
+          
+          <div style="display: grid; gap: 2rem; margin-bottom: 2rem;">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+              <div style="width: 50px; height: 50px; background: rgba(255,255,255,0.2); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                <i class="fas fa-phone" style="font-size: 1.2rem;"></i>
+              </div>
+              <div>
+                <div style="font-weight: 600; margin-bottom: 0.25rem;">Phone</div>
+                <a href="tel:+916296530026" style="color: var(--white); text-decoration: none;">+91 6296530026</a>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 1rem;">
+              <div style="width: 50px; height: 50px; background: rgba(255,255,255,0.2); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                <i class="fab fa-whatsapp" style="font-size: 1.2rem;"></i>
+              </div>
+              <div>
+                <div style="font-weight: 600; margin-bottom: 0.25rem;">WhatsApp</div>
+                <a href="https://wa.me/916296530026" target="_blank" style="color: var(--white); text-decoration: none;">Chat Now</a>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 1rem;">
+              <div style="width: 50px; height: 50px; background: rgba(255,255,255,0.2); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                <i class="fas fa-clock" style="font-size: 1.2rem;"></i>
+              </div>
+              <div>
+                <div style="font-weight: 600; margin-bottom: 0.25rem;">Business Hours</div>
+                <div>Mon-Sat: 10AM - 7PM</div>
+                <div>Sunday: Closed</div>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://www.instagram.com/resinwith..love..06?igsh=MXZxNjB1YzNnazc3dg==" target="_blank" 
+             style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(255,255,255,0.2); color: var(--white); padding: 1rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 600; transition: all 0.3s ease;">
+            <i class="fab fa-instagram"></i>
+            Follow on Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Resin With Love</h3>
+          <p>Handcrafted with love and care. Each piece tells a unique story.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="custom-orders.html">Custom Orders</a>
+          <a href="about.html">About</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="https://wa.me/916296530026" target="_blank">WhatsApp</a>
+          <a href="https://www.instagram.com/resinwith..love..06?igsh=MXZxNjB1YzNnazc3dg==" target="_blank">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Resin With Love. Made with ❤️ for beautiful creations.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/916296530026" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp" style="font-size: 1.5rem; color: white;"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

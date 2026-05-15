@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resin With Love - Premium Handmade Resin Art</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">Resin With Love</a>
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        
+        <li><a href="products.html">Products</a></li>
+        <li><a href="custom-orders.html">Custom</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Handcrafted Resin Art<br>with Love & Care</h1>
+        <p>Discover our premium collection of handmade resin creations. Each piece is uniquely crafted with passion and attention to detail, perfect for gifting or personal treasures.</p>
+        <a href="#products" class="cta-button">Shop Collection</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero-resin.jpg" alt="Premium Resin Art Collection" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section id="products" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Collection</h2>
+      <div class="products-grid">
+        <div class="product-card fade-in">
+          <img src="images/keychain.jpg" alt="Resin Keychain" class="product-image" loading="lazy">
+          <div class="product-info">
+            <h3>Resin Keychain</h3>
+            <div class="product-price">₹99</div>
+            <button class="add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card fade-in">
+          <img src="images/earrings.jpg" alt="Resin Earrings" class="product-image" loading="lazy">
+          <div class="product-info">
+            <h3>Resin Earrings</h3>
+            <div class="product-price">₹800</div>
+            <button class="add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card fade-in">
+          <img src="images/frame.jpg" alt="Customized Frame" class="product-image" loading="lazy">
+          <div class="product-info">
+            <h3>Customized Frame</h3>
+            <div class="product-price">₹1299</div>
+            <button class="add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card fade-in">
+          <img src="images/bouquet.jpg" alt="Resin Bouquet" class="product-image" loading="lazy">
+          <div class="product-info">
+            <h3>Resin Bouquet</h3>
+            <div class="product-price">₹1499</div>
+            <button class="add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card fade-in">
+          <img src="images/letterkeychain.jpg" alt="Resin Letter Keychain" class="product-image" loading="lazy">
+          <div class="product-info">
+            <h3>Resin Letter Keychain</h3>
+            <div class="product-price">₹899</div>
+            <button class="add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="products.html" class="cta-button" style="font-size: 1.2rem; padding: 1.2rem 3rem;">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section class="section" style="background: var(--cream);">
+    <div class="container">
+      <h2 class="section-title">Loved by Customers</h2>
+      <div class="reviews-grid" id="reviews-container">
+        <!-- Reviews will be dynamically added here -->
+      </div>
+      
+      <!-- Review Form -->
+      <form class="review-form fade-in" id="reviewForm">
+        <h3 style="text-align: center; margin-bottom: 2rem; color: var(--text-dark);">Share Your Experience</h3>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="reviewerName" required>
+        </div>
+        <div class="form-group">
+          <label>Your Review</label>
+          <textarea rows="4" id="reviewText" required placeholder="Tell us about your experience..."></textarea>
+        </div>
+        <button type="submit" class="cta-button" style="width: 100%;">Submit Review</button>
+      </form>
+    </div>
+  </section>
+
+  
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Resin With Love</h3>
+          <p>Handcrafted with love and care. Each piece tells a unique story.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="custom-orders.html">Custom Orders</a>
+          <a href="about.html">About</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="https://wa.me/919876543210" target="_blank">WhatsApp</a>
+          <a href="https://www.instagram.com/resinwith..love..06?igsh=MXZxNjB1YzNnazc3dg==" target="_blank">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Resin With Love. Made with ❤️ for beautiful creations.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/916296530026" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp" style="font-size: 1.5rem; color: white;"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
